@@ -210,7 +210,7 @@ test('7c. plain export names: Export and Export All, with the option off and on'
     return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`;
   }, 'modest-text:v1:tab:' + id);
   const dl = await download(page, () => page.click('#btn-export-all'));
-  const files = execFileSync('unzip', ['-Z1', dl.path], { encoding: 'utf8' }).trim().split('\n').sort();
+  const files = execFileSync('unzip', ['-Z1', dl.path], { encoding: 'utf8' }).trim().split(/\r?\n/).sort(); // CRLF on Windows
   expect(files).toEqual(['notes-de-reunion-2.txt', 'resume.md', 'resume-2.md', `note-${stamp}.txt`].sort());
 });
 
