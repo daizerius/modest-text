@@ -82,11 +82,28 @@ Run one project or one test while working, but run all six before committing.
   and nothing answers the rest. Claim the key in every state, or leave it alone.
 - **Comments say why, not what**, and name the measurement when there was one.
 - **Every fix gets a test that fails without it.** Check that it does.
-- **No links to AI chat sessions,** anywhere: files, commit messages, tags, releases, issues or pull
-  requests. A co-author trailer is fine; a session URL is not.
 - The interface is English and French throughout; user-visible strings live in `src/i18n.js`.
 - Help is a plain HTML page (`#help-view`), not a CodeMirror document, so the browser's own find
   works there and the app's find bar deliberately stays out of it.
+
+## AI
+
+1. **Disclose:** one line in the README ("written with Claude in Claude Code") and, if the repo has
+   an `ABOUT.md`, a "Making of" paragraph there.
+2. **Mark commits:** AI-assisted commits carry a `Co-Authored-By:` trailer naming the model. Old
+   history is not rewritten.
+3. **Roles:** the owner sets the requirements, makes the decisions and is responsible for what is
+   released, however it was written.
+4. **No links to AI chat sessions,** anywhere: files, commit messages, tags, releases, issues or pull
+   requests. A co-author trailer is fine; a session URL is not.
+5. **No personal data** beyond the credit the owner chose: no home paths, private emails or work
+   information.
+6. **AI does not publish on its own:** pushing, releasing or posting needs the owner's go.
+7. **Other people's work:** third-party code and assets are credited with their licenses, including
+   anything an AI brings in.
+
+**Before a push, pull request, release or making a repo public:** check what is about to be published
+against points 1, 2, 4, 5 and 7, and report what was found.
 
 ## CI
 
